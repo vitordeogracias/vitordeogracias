@@ -1,11 +1,14 @@
 ## Hi there, I'm Vitor 👋
 
-🎬 Motion designer and video editor learning **front-end development**.
+Video editor and motion designer with **11 years of experience**, now transitioning into **front-end development**.
 
+### 🎬 About me
+
+- 🎞️ **11 years** of experience in video editing and motion design
+- 🏙️ Specialized in 3D videos for real estate launches
+- 🎨 Color grading and audio mixing
 - 🌱 Currently learning **HTML, CSS and JavaScript**
-- 🎞️ Background in motion design, 3D real estate videos, color grading and audio mixing
-- 📚 Building my first project: a website about **Fyodor Dostoevsky**
-- 🇧🇷 Based in Brazil · Learning English and Italian
+- 🌍 Based in Brazil · Learning English, Spanish and Italian
 
 ### 💻 Tech Stack
 
