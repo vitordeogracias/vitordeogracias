@@ -3,10 +3,10 @@
 </p>
 
 <h1 align="center">Hi 👋, I'm Vitor</h1>
-<h3 align="center">AI-Powered Video Editor → Learning Python</h3>
+<h3 align="center">AI-Powered Video Editor → Future AI Engineer</h3>
 
 <p align="center">
-  Video editor with <b>11 years of experience</b>, using <b>AI</b> in my workflow and now focusing on <b>Python</b> to build my path into software development.
+  Video editor with <b>11 years of experience</b>, already using <b>AI</b> in my workflow. Now learning <b>Python</b> to build AI applications and become an <b>AI Engineer</b>.
 </p>
 
 ---
@@ -15,7 +15,8 @@
 
 - 🎞️ **11 years** of experience in video editing
 - 🤖 Specialized in **AI-powered** and 3D videos for real estate launches
-- 🐍 Currently focused on **Python**, also studying HTML and CSS
+- 🐍 Currently learning **Python**, also studying HTML and CSS
+- 🎯 Goal: become an **AI Engineer**
 - 🌍 Based in Brazil · Learning English, Spanish and Italian
 
 <h2 align="center">💻 Tech Stack</h2>
