@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  <b>Also using:</b> CapCut · AI tools 🤖
+  <b>Also using:</b> AI tools 🤖
 </p>
 
 ---
