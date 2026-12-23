@@ -3,10 +3,10 @@
 </p>
 
 <h1 align="center">Hi 👋, I'm Vitor</h1>
-<h3 align="center">Video Editor & Motion Designer → Front-end Developer</h3>
+<h3 align="center">Video Editor → Python Developer</h3>
 
 <p align="center">
-  Video editor and motion designer with <b>11 years of experience</b>, now transitioning into front-end development.
+  Video editor with <b>11 years of experience</b>, now focusing on <b>Python</b> and building my path into software development.
 </p>
 
 ---
@@ -16,13 +16,13 @@
 - 🎞️ **11 years** of experience in video editing and motion design
 - 🏙️ Specialized in 3D videos for real estate launches
 - 🎨 Color grading and audio mixing
-- 🌱 Currently learning **HTML, CSS and JavaScript**
+- 🐍 Currently focused on **Python**, also studying HTML and CSS
 - 🌍 Based in Brazil · Learning English, Spanish and Italian
 
 <h2 align="center">💻 Tech Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,vscode,git,github&perline=6" alt="Tech stack">
+  <img src="https://skillicons.dev/icons?i=py,html,css,vscode,git,github&perline=6" alt="Tech stack">
 </p>
 
 <h2 align="center">🎨 Design & Video</h2>
