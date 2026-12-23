@@ -15,7 +15,6 @@
 
 - 🎞️ **11 years** of experience in video editing and motion design
 - 🏙️ Specialized in 3D videos for real estate launches
-- 🎨 Color grading and audio mixing
 - 🐍 Currently focused on **Python**, also studying HTML and CSS
 - 🌍 Based in Brazil · Learning English, Spanish and Italian
 
